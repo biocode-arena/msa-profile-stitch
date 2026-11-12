@@ -1,0 +1,25 @@
+{
+  "flow_has_accent_key": true,
+  "flow_stage_count": 11,
+  "flow_stage_titles": [
+    "Compare residue words",
+    "Blend local guide scores",
+    "Choose the next cluster pair",
+    "Set profile gap costs",
+    "Score profile columns",
+    "Align the chosen profiles",
+    "Join rows along the traceback",
+    "Choose a central sequence",
+    "Build a center-star alignment",
+    "Select the scoring winner",
+    "Realign each sequence"
+  ],
+  "tool": "Profile Stitch",
+  "category": "msa",
+  "ontology_task": "msa",
+  "feed_date": "2026-11-11",
+  "ontology_row_count": 31,
+  "tool_method_count": 12,
+  "ontology_outside_count": 1,
+  "ontology_alt": "Profile Stitch ranks 20 of 26 in msa (Combined 34.0, SOTA baseline 51.4). It uses 12 ontology methods; 1 are outside the reference library (1 published in field)."
+}
