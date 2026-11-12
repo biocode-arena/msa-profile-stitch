@@ -22,9 +22,10 @@ Rank 20 of 26 in the msa Software Ranking, feed of 2026-11-11.
 
 *Figure 1. How Profile Stitch works. Steps of the default run in the benchmark, summarised by an LLM from the benchmarked source, each anchored to code lines. Tags name the ontology slot. ◆ step uses a method outside the reference library (figure 2).*
 
-Builds an average-linkage guide from k-mer similarity and selected local alignment scores, then merges profiles with affine gaps and occupancy-weighted residue scores.
-For families of at most 20 sequences, it also evaluates a center-star alignment and retains the better internal score.
-Up to two leave-one-out refinement passes accept score-improving realignments.
+- Build an average-linkage guide tree from k-mer similarity and selected local alignment scores
+- Merge profiles with affine gaps and occupancy-weighted residue scores
+- Evaluate a center-star alternative for at most 20 sequences, retaining the better internal score
+- Accept score-improving realignments in up to two leave-one-out refinement passes
 
 ## Design compared with established tools
 
