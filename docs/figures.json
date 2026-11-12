@@ -21,5 +21,5 @@
   "ontology_row_count": 31,
   "tool_method_count": 12,
   "ontology_outside_count": 1,
-  "ontology_alt": "Profile Stitch ranks 20 of 26 in msa (Combined 34.0, SOTA baseline 51.4). It uses 12 ontology methods; 1 are outside the reference library (1 published in field)."
+  "ontology_alt": "Profile Stitch ranks 20 of 26 in msa (Combined 34.0, SOTA baseline 51.4). It uses 12 ontology methods; 1 is outside the reference library (1 published in field)."
 }

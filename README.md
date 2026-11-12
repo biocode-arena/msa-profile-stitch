@@ -28,7 +28,7 @@ Up to two leave-one-out refinement passes accept score-improving realignments.
 
 ## Design compared with established tools
 
-![Profile Stitch ranks 20 of 26 in msa (Combined 34.0, SOTA baseline 51.4). It uses 12 ontology methods; 1 are outside the reference library (1 published in field).](docs/ontology.svg)
+![Profile Stitch ranks 20 of 26 in msa (Combined 34.0, SOTA baseline 51.4). It uses 12 ontology methods; 1 is outside the reference library (1 published in field).](docs/ontology.svg)
 
 *Figure 2. Profile Stitch beside the established msa tools. Top: rank and the three scores (0–100); a dark tick on each bar marks the SOTA baseline (Leading SOTA tools). Below: the ontology methods each tool uses, mapped by an LLM onto a draft ontology, and S, their method-level similarity to Profile Stitch. Shared methods show design resemblance, not copying, quality or novelty; a method outside the reference library can still be published or textbook.*
 
